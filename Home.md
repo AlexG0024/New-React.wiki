@@ -6,5 +6,5 @@ Welcome to the New-React wiki!
 * pm install react-time-ago javascript-time-ago --save
 * npm install tailwindcss react-router-dom postcss-cli --save-dev
 * npx tailwindcss init
-
+* npm i react-toastify
 
